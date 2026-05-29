@@ -3,7 +3,7 @@ Task 1: Poster Design - Golden Five
 Objective:
 To create a premium promotional advertisement poster for a luxury tile and home interior brand.
 
-Tools Used
+Tools Used:
 Canva 
 
 Steps Performed
