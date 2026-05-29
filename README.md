@@ -1,6 +1,6 @@
 Task 1: Poster Design - Golden Five
 
-Objective
+Objective:
 To create a premium promotional advertisement poster for a luxury tile and home interior brand.
 
 Tools Used
@@ -10,7 +10,7 @@ Steps Performed
 
 Background Selection: Chose a high-quality white marble background with golden veins to give the poster a luxury, premium look.
 
-Branding & Logo Placement: Placed the "Golden Five" brand name and geometric house logo clearly in the top-left corner using a matching gold color.
+Branding & Logo Placement: Placed the shop name "Golden Five" and the geometric house logo clearly in the top-left corner using a matching gold color.
 
 Typography Styling: Added the main marketing tagline "Perfect Tiles. Perfect Homes." using a bold, clean black font to ensure it is very easy to read.
 
